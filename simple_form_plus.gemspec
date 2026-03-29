@@ -16,5 +16,5 @@ Gem::Specification.new do |spec|
   spec.require_paths = ["lib"]
 
   spec.add_dependency "simple_form", ">= 5.0"
-  spec.add_dependency "railties",    ">= 6.0"
+  spec.add_dependency "railties",    ">= 7.0", "< 9"
 end

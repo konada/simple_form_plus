@@ -42,7 +42,7 @@ No generator changes needed. The Railtie registers everything automatically on b
 
 ## Prerequisites & JavaScript setup
 
-### Importmap (default Rails 7)
+### Importmap (default Rails 7 & 8)
 
 ```console
 ./bin/importmap pin dropzone
