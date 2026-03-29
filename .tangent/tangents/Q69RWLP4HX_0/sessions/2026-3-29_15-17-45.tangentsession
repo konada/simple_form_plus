@@ -1,0 +1,24 @@
+{
+	"threadHistory": [
+		{
+			"thread": [
+				"FILES/README.md"
+			],
+			"currentNode": "FILES/README.md"
+		}
+	],
+	"threadIndex": 0,
+	"previousSession": "",
+	"map": {
+		"nodes": {
+			"FILES/README.md": {
+				"node": "FILES/README.md",
+				"isRoot": false,
+				"strength": 2,
+				"dateCreated": "2026-03-29T13:17:48.507Z"
+			}
+		},
+		"connections": []
+	},
+	"version": 1
+}
